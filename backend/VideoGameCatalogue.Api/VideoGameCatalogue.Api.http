@@ -1,0 +1,2 @@
+﻿### API smoke test
+GET http://localhost:5000/api/videogames
