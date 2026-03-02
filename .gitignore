@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local task artifacts
+.config/
+
+# Backend (.NET)
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Frontend (Angular / Node)
+frontend/videogame-catalogue/node_modules/
+frontend/videogame-catalogue/dist/
+frontend/videogame-catalogue/.angular/
+frontend/videogame-catalogue/coverage/
+npm-debug.log*
+yarn-error.log*
